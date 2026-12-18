@@ -1,0 +1,78 @@
+/* Reset და Box Model */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* მემკვიდრეობითობა body-ზე */
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  color: #1e293b;
+  background-color: #f1f5f9;
+  line-height: 1.6;
+}
+
+/* პროფილის ბარათი */
+.profile-card {
+  max-width: 400px;
+  width: 90%;
+  margin: 50px auto;
+  padding: 2rem;
+  background-color: #ffffff;
+  border: 2px solid #cbd5e1;
+  border-radius: 16px;
+  text-align: center;
+}
+
+/* ფოტო dotted ჩარჩოთი */
+.profile-img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 3px dotted #2563eb;
+  padding: 4px;
+  margin-bottom: 1rem;
+  object-fit: cover;
+}
+
+.profile-name {
+  font-size: 1.5rem;
+  margin-bottom: 0.25rem;
+}
+
+.profile-role {
+  font-size: 1rem;
+  color: #2563eb;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.profile-bio {
+  font-size: 0.95rem;
+  color: #475569;
+  margin-bottom: 1.5rem;
+}
+
+/* ღილაკები (inline-block + padding) */
+.btn {
+  display: inline-block;
+  padding: 0.6rem 1.2rem;
+  font-size: 0.95rem;
+  text-decoration: none;
+  border-radius: 8px;
+  margin: 0 0.3rem;
+}
+
+.btn-primary {
+  background-color: #2563eb;
+  color: #ffffff;
+  border: 2px solid #2563eb;
+}
+
+/* მეორე ღილაკი dashed ჩარჩოთი */
+.btn-secondary {
+  background-color: transparent;
+  color: #2563eb;
+  border: 2px dashed #2563eb;
+}
